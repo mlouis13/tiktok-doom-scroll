@@ -1,0 +1,167 @@
+* {
+	color: white;
+	font-family: "Inter", sans-serif;
+}
+body {
+	background-color: black;
+}
+.grandecarte {
+	padding: 16px 16px 12px 16px;
+}
+.carte {
+	padding: 12px;
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	gap: 12px;
+}
+.grandmilieu {
+	display: flex;
+	gap: 10px;
+}
+.gauche {
+	display: flex;
+	flex-direction: column;
+}
+.milieu {
+	background-color: #56565633;
+	display: flex;
+	flex-direction: column;
+}
+.artefactvideo {
+	display: flex;
+	flex-direction: column;
+	justify-content: end;
+	align-items: center;
+	gap: 4px;
+}
+.input {
+	display: flex;
+	align-items: center;
+	padding: 7px;
+	border-radius: 25px;
+	width: 80%;
+	background-color: #212121;
+	gap: 5px;
+}
+input {
+	width: 70%;
+	background-color: #212121;
+	border: none;
+}
+.home {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.explore {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.following {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.upload {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.live {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.profile {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.more {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.rond {
+	border-radius: 99999px;
+	object-fit: cover;
+}
+.like {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.commentaire {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.favoris {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.partager {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.gris {
+	color: #7e7e7e;
+}
+.haut {
+	display: flex;
+	gap: 6px;
+}
+.getcoins {
+	display: flex;
+	background-color: #212121;
+	border-radius: 48px;
+	padding: 4px 12px;
+	gap: 12px;
+}
+.applis {
+	display: flex;
+	background-color: #212121;
+	border-radius: 48px;
+	padding: 4px 12px;
+	gap: 12px;
+}
+video {
+	position: relative;
+}
+.titre {
+	position: absolute;
+	top: 770px;
+}
+.gotaga {
+	color: #a6a6a6;
+	font-weight: 500px;
+}
+.fleche {
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: end;
+	gap: 24px;
+}
+.up {
+	background-color: #212121;
+	border-radius: 99999999px;
+	object-fit: cover;
+}
+.down {
+	background-color: #212121;
+	border-radius: 99999999px;
+	object-fit: cover;
+}
+button {
+	background-color: #ff3b5c;
+	padding: 12px;
+	border: none;
+}
